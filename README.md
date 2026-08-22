@@ -15,14 +15,6 @@ Third-year Electronics and Communication Engineering student with strong interes
 
 ---
 
-### Environmental Telemetry System 
-- Developed an IoT-based environmental monitoring system for real-time tracking of temperature, humidity, air quality, and light intensity.
-- Used ESP32, DHT22, MQ135 gas sensor, and LDR sensors for continuous environmental data collection.
-- Implemented wireless data transmission using MQTT protocol for remote monitoring.
-- Designed dashboard integration for live data visualization and environmental alerts.
-- Contributed to sensor interfacing, embedded programming, and IoT communication setup.
-- Improved knowledge in smart monitoring systems, cloud connectivity, and real-time environmental analysis.
-
 ---
 
 ### Smart Evac – Community Flood Monitoring System
