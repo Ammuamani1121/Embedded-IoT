@@ -1,7 +1,7 @@
 # Amani Muthyala – IoT Portfolio
 
 ## Career Objective
-Third-year Electronics and Communication Engineering student with strong interest in Embedded Systems, IoT, and smart hardware projects. Looking for internship opportunities to gain practical experience and improve technical skills in real-world applications.
+Electronics and Communication Engineering student with strong interest in Embedded Systems, IoT, and smart hardware projects. Looking for internship opportunities to gain practical experience and improve technical skills in real-world applications.
 
 ---
 
