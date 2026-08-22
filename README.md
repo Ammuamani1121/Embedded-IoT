@@ -25,7 +25,7 @@ Third-year Electronics and Communication Engineering student with strong interes
 
 ---
 
-### Safe Evac – Community Flood Monitoring System
+### Smart Evac – Community Flood Monitoring System
 - Developed an IoT-based flood monitoring system using ESP32, rain sensors, and ultrasonic sensors.
 - Monitored flood conditions in real time.
 - Provided early warning alerts through buzzers and LEDs.
@@ -75,7 +75,4 @@ Third-year Electronics and Communication Engineering student with strong interes
 ## Career Interests
 - Embedded Systems
 - IoT Development
-- Automation
-- Smart Monitoring Systems
-- Environmental Monitoring
 - Robotics
