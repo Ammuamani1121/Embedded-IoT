@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drain Monitoring History</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <header class="main-header">
+    <h1>📈 Historical Data</h1>
+    <a href="index.html" class="history-btn">⬅ Back to Dashboard</a>
+  </header>
+
+  <main class="dashboard">
+    <section class="card">
+      <h2>Water Level History</h2>
+      <canvas id="historyChart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>History Log</h2>
+      <table id="historyTable">
+        <thead>
+          <tr><th>Time</th><th>Measured</th><th>Predicted</th><th>Status</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script type="module" src="history.js"></script>
+</body>
+</html>
