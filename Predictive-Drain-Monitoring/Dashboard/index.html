@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Predictive Drain Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="main-header">
+    <h1>💧 Predictive Drain Monitoring Dashboard</h1>
+    <div class="header-actions">
+      <span id="system-status" class="status normal">Normal</span>
+      <a href="history.html" class="history-btn">📊 View History</a>
+    </div>
+  </header>
+
+  <!-- DASHBOARD GRID -->
+  <main class="dashboard">
+    <!-- SENSOR DATA -->
+    <section class="card">
+      <h2>Sensor Data</h2>
+      <p><strong>Water Level:</strong> <span id="water-level">--</span> cm</p>
+      <p><strong>Waste Status:</strong> <span id="waste-status">--</span></p>
+      <p><strong>Weather:</strong> <span id="condition">--</span></p>
+      <p><strong>Temperature:</strong> <span id="temp">--</span> °C</p>
+      <p><strong>Humidity:</strong> <span id="humidity">--</span>%</p>
+    </section>
+
+    <!-- WATER LEVEL CHART -->
+    <section class="card">
+      <h2>Water Level Trends</h2>
+      <canvas id="waterChart"></canvas>
+    </section>
+
+    <!-- CAMERA FEED -->
+    <section class="card">
+      <h2>Live Camera Feed</h2>
+      <img id="camera-feed" alt="Camera Feed" />
+      <p><strong>Image Status:</strong> <span id="image-status">--</span></p>
+      <p><strong>Confidence:</strong> <span id="image-confidence">--</span></p>
+    </section>
+
+    <!-- PREDICTION -->
+    <section class="card prediction-card">
+      <h2>AI Prediction</h2>
+      <p><strong>Next 5-Min Prediction:</strong></p>
+      <div id="prediction-result">--</div>
+      <button id="predict-now">Predict Now</button>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
