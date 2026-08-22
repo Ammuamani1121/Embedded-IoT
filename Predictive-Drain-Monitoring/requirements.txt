@@ -1,0 +1,6 @@
+tensorflow
+opencv-python
+firebase-admin
+numpy
+scipy
+matplotlib
