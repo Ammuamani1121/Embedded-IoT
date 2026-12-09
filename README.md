@@ -20,7 +20,7 @@ Electronics and Communication Engineering student with strong interest in Embedd
 
 **Technologies & Tools:** Verilog HDL, Nexys A7-100T FPGA, ESP8266, UART, FSM, FIFO, Xilinx Vivado, Arduino IDE, C, GTK, Ubuntu Linux.
 
-**Skills Demonstrated:** RTL Design, Digital Logic Design, Serial Communication, Functional Verification, Hardware-Software Integration, and Embedded Systems.
+
 ----
 
 ##  Autonomous Smart Parking and Navigation Robot
